@@ -11,7 +11,7 @@ caveats), and configure some of the launch properties, like whether to "poof" wh
 to display when the screen is locked.
 
 Included with the Yo app is a launcher utility named `yo_scheduler`. Yo allows you to call it from the
-commandline, but only when a user is actively logged into a GUI session (and
+command line, but only when a user is actively logged into a GUI session (and
 generally, by that user). That's where the launcher script steps in. `yo_scheduler`
 takes ideas from the [excellent Outset
 tool](https://github.com/chilcote/outset) to guarantee that configured
@@ -33,7 +33,7 @@ want to permanently customize the icon/app name/etc, you can modify the XCode pr
 yourself. Instructions are provided below.
 
 Finally, thanks to @jatoben for the gracious sharing of his Swift
-[CommandLine](https://github.com/jatoben/CommandLine) library/Framework on GitHub.
+[command line](https://github.com/jatoben/CommandLine) library/Framework on GitHub.
 
 ## Build & Installation
 You only need to follow these instructions if you want to build the app
@@ -94,8 +94,8 @@ The following arguments control the body text for the notification. When the but
 #### Notification Button Arguments
 By default, with no button arguments, notifications have a single button, labeled `Close`, which dismisses the otherwise persistent notification. The following arguments allow you to configure the "action" button text, and what it does when clicked, and to customize the cancel button's text.
 * `-b`, `--action-btn` [text]: Include an action button, with the button label text
-supplied to this argument. The maximum length of this button is 25 characters, although using more than 8 characters will result in the main notification text decreasing in maximum size to accomodate the button.
-* `-o`, `--other-btn` [text]: Specify the "Cancel" button label text. This button is always visible, and if not specified, defaults to `Close`. The maximum length of this button is 25 characters, although using more than 8 characters will result in the main notification text decreasing in maximum size to accomodate the button.
+supplied to this argument. The maximum length of this button is 25 characters, although using more than 8 characters will result in the main notification text decreasing in maximum size to accommodate the button.
+* `-o`, `--other-btn` [text]: Specify the "Cancel" button label text. This button is always visible, and if not specified, defaults to `Close`. The maximum length of this button is 25 characters, although using more than 8 characters will result in the main notification text decreasing in maximum size to accommodate the button.
 * `-a`, `--action-path` [path]: This option allows you to specify what happens
 when the action button is pressed. Acceptable arguments are the path to an
 application to open, a URL to be opened in the default web browser, a path to a file to open in its default handler (e.g. PDF in Preview, etc), or any other file type that has a handler. Behind the scenes, Yo
